@@ -19,4 +19,10 @@ Please proceed with the task by translating the Japanese instructing the followi
 |----------------------------------------------------------------------------------------------------|
 
 ### 5.Local PCにDockerを設置して、サンプルAPIを作成
+以下の２つの中で、１つを選んで作成してください。
+２つを全部作成しても大丈夫です。
+現在LeoThaiでは１番の「Rails+GraphQL」のプロジェクトをやっています。
+1. Docker, Ruby on rails, PostgreSQL, GraphQL, Altair
+1. Docker, PHP Laravel(or Lumen), MySQL, RestAPI, Postman
+
 
