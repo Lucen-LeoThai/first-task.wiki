@@ -40,3 +40,21 @@ name: leo, john, lisa
 city_id: 1, 2, 3
 email: leo@mail.com, john@mail.com, lisa@mail.com
 </pre>
+
+### 作業Tool
+* vscode
+
+### データの取得
+APIに「city_id=1」を渡して、ユーザ情報を取得する
+
+### 終わったら
+* APIから取得したJSONをLINEで送ってください。
+* 作業が終わったらGithubにコミットしてください。
+* そのGithubのURLをLINEで教えてください。
+* 作成したソースを使って同じ作業環境を作る手順をGithubのWikiに分かりやすく説明を作成してください。
+
+### その他
+* docker-compose.ymlはインターネット上にあるサンプルを使っても大丈夫です。一番シンプルに作成してください。
+* 分からない事があったらLINEで質問してください。その質問は英語または日本語を使ってください。
+
+以上です。
