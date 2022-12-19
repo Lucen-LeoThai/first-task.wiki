@@ -11,6 +11,7 @@ Please proceed with the task by translating the Japanese instructing the followi
 ### 3.Githubアカウント作成
 １番で作成したGmailを使って、Githubでアカウントを作成してください。
 
-### 4.新規レポジトリー作成(Create a new repos)
+### 4.新規レポジトリー作成(Create a new repository)
 * Repository name: first-task
 * public or private: public
+|![Create a new repository](https://github.com/Lucen-LeoThai/first-task/blob/main/wiki/firstTask.png)|
