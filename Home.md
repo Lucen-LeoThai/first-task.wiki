@@ -25,4 +25,18 @@ Please proceed with the task by translating the Japanese instructing the followi
 1. Docker, Ruby on rails, PostgreSQL, GraphQL, Altair
 1. Docker, PHP Laravel(or Lumen), MySQL, RestAPI, Postman
 
-
+### 6.簡単なAPI作成
+* Master
+<pre>
+table name: cities
+id: 1, 2, 3
+name: seoul, tokyo, bankok
+</pre>
+* User
+<pre>
+table name: users
+id: 1, 2, 3
+name: leo, john, lisa
+city_id: 1, 2, 3
+email: leo@mail.com, john@mail.com, lisa@mail.com
+</pre>
