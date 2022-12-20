@@ -50,7 +50,7 @@ APIに「city_id=1」を渡して、ユーザ情報を取得する
 <pre>
 http://localhost:8081/api/get_user?city_id=1
 </pre>
-1. Rails+GraphQL
+2. Rails+GraphQL
 <pre>
 http://localhost:3100/api/graphql
 {
