@@ -46,6 +46,22 @@ email: leo@mail.com, john@mail.com, lisa@mail.com
 
 ### データの取得
 APIに「city_id=1」を渡して、ユーザ情報を取得する
+1. Larabel+RestAPI
+<pre>
+http://localhost:8081/api/get_user?city_id=1
+</pre>
+1. Rails+GraphQL
+<pre>
+http://localhost:3100/api/graphql
+{
+  getUser(city_id: 1) {
+    id
+    name
+    cityName
+    email
+  }
+}
+</pre>
 
 ### 終わったら
 * APIから取得したJSONをLINEで送ってください。
