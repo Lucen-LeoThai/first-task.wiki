@@ -24,7 +24,7 @@ Please proceed with the task by translating the Japanese instructing the followi
 現在LeoThaiでは１番の「Rails+GraphQL」のプロジェクトをやっています。
 1. Docker, Ruby on rails, PostgreSQL, GraphQL, Altair ⇒ sample site: https://jigarius.com/blog/ruby-on-rails-with-docker-compose
 1. Docker, PHP Laravel(or Lumen), MySQL, RestAPI, Postman ⇒ sample site: https://github.com/saada/docker-lumen
-
+1. Docker, Node.js(Express), MySQL, RestAPI, Postman ⇒ sample site: https://www.bezkoder.com/docker-compose-nodejs-mysql/
 ### 6.簡単なAPI作成
 * Master
 <pre>
@@ -46,9 +46,15 @@ email: leo@mail.com, john@mail.com, lisa@mail.com
 
 ### データの取得
 APIに「user_id=1」を渡して、ユーザ情報を取得する
-1. Larabel+RestAPI
+1. Larabel+RestAPI or Node.js+RestAPI
 <pre>
-http://localhost:8081/api/getUser/1
+http://localhost:8091/api/getUser/1
+{
+    "id": 1,
+    "name": "leo",
+    "cityName": "seoul",
+    "Email": "leo@mail.com",
+}
 </pre>
 2. Rails+GraphQL
 <pre>
