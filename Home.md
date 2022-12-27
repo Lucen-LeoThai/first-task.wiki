@@ -46,17 +46,7 @@ email: leo@mail.com, john@mail.com, lisa@mail.com
 
 ### データの取得
 APIに「user_id=1」を渡して、ユーザ情報を取得する
-1. `Larabel+RestAPI` or `Node.js+RestAPI`
-<pre>
-http://localhost:8091/api/getUser/1
-{
-    "id": 1,
-    "name": "leo",
-    "cityName": "seoul",
-    "Email": "leo@mail.com",
-}
-</pre>
-2. `Rails+GraphQL`
+1. `Rails+GraphQL`
 <pre>
 http://localhost:3100/api/graphql
 {
@@ -66,6 +56,16 @@ http://localhost:3100/api/graphql
     cityName
     email
   }
+}
+</pre>
+2. `Larabel+RestAPI` or `Node.js+RestAPI`
+<pre>
+http://localhost:8091/api/getUser/1
+{
+    "id": 1,
+    "name": "leo",
+    "cityName": "seoul",
+    "Email": "leo@mail.com",
 }
 </pre>
 
