@@ -22,7 +22,7 @@ Please proceed with the task by translating the Japanese instructing the followi
 以下の２つの中で、１つを選んで作成してください。
 ２つを全部作成しても大丈夫です。
 現在LeoThaiでは１番の「Rails+GraphQL」のプロジェクトをやっています。
-1. `Docker, Ruby on rails, PostgreSQL, GraphQL, Altair` <br>⇒ [sample site](https://jigarius.com/blog/ruby-on-rails-with-docker-compose)
+1. `Docker, Ruby on rails, PostgreSQL, GraphQL, Altair` <br>⇒ [sample site1](https://jigarius.com/blog/ruby-on-rails-with-docker-compose)、[sample site2](https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/rails)、[sample site3](https://alpaca0984.github.io/2017/08/31/nginx-rails-postgres-with-docker-compose)
 1. `Docker, PHP Laravel(or Lumen), MySQL, RestAPI, Postman` <br>⇒ [sample site](https://github.com/saada/docker-lumen)
 1. `Docker, Node.js(Express), MySQL, RestAPI, Postman` <br>⇒ [sample site](https://www.bezkoder.com/docker-compose-nodejs-mysql)
 ### 6.簡単なAPI作成
